@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { accessibility as a, email } from '../content/site';
+import { href } from '../lib/url';
+---
+<Base path="/accessibility">
+  <header class="wrap page-head">
+    <h1>{a.h1}</h1>
+    <p class="intro">{a.intro}</p>
+  </header>
+  <div class="wrap block">
+    <dl class="rows">{a.points.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+    <p>Email <a href={`mailto:${email}`}>{email}</a>. Safety questions: <a href={href('/safety')}>Safety &amp; Ethics</a>.</p>
+  </div>
+</Base>

@@ -1,0 +1,14 @@
+---
+import { faqPage, type Faq } from '../content/site';
+import { href } from '../lib/url';
+const { items } = Astro.props as { items: Faq[] };
+---
+<div class="faq">
+  {items.map((f) => (
+    <details data-faq>
+      <summary>{f.q}</summary>
+      <p>{f.a}</p>
+      <p><a href={href(f.href)} aria-label={`${faqPage.more}: ${f.q}`}>{faqPage.more}</a></p>
+    </details>
+  ))}
+</div>

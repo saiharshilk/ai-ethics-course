@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Accent from '../components/Accent.astro';
+import FaqList from '../components/FaqList.astro';
+import { faqPage as f, faqs, email } from '../content/site';
+import { href } from '../lib/url';
+---
+<Base path="/faq" accent="knowledge">
+  <div class="wrap faq-top">
+    <header class="page-head">
+    <h1>{f.h1}</h1>
+    <p class="intro">{f.intro} Safety questions are covered on <a href={href('/safety')}>Safety &amp; Ethics</a>.</p>
+  </header>
+    <Accent kind="cute" />
+  </div>
+  <div class="wrap">
+    <div class="faq-page">
+      <div class="needs-js">
+        <input class="field" type="search" data-faq-search aria-label={f.search} placeholder={f.search} autocomplete="off" />
+        <p class="count" role="status" data-faq-count></p>
+      </div>
+      <FaqList items={faqs} />
+      <p data-faq-empty hidden>{f.empty} <a href={`mailto:${email}`}>{email}</a>.</p>
+    </div>
+  </div>
+</Base>

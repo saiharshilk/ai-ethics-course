@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui } from '../content/site';
+import { href } from '../lib/url';
+---
+<Base path="/404">
+  <header class="wrap page-head">
+    <h1>Page not found</h1>
+    <p class="intro">{ui.notFound}</p>
+    <div class="actions"><a class="button" href={href('/')}>Go to Home</a><a class="button" href={href('/safety')}>Safety &amp; Ethics</a></div>
+  </header>
+</Base>

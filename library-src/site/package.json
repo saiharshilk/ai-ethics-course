@@ -1,0 +1,23 @@
+{
+  "name": "coworkshop-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check:links": "node scripts/check-links.mjs",
+    "prebuild": "node scripts/sync-runtime.mjs",
+    "predev": "node scripts/sync-runtime.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@splinetool/runtime": "^2.0.225",
+    "astro": "^7.4.13",
+    "lenis": "^1.3.29",
+    "three": "^0.187.0"
+  }
+}

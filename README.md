@@ -1,6 +1,6 @@
 # AI ethics. Who gets a say?
 
-A 60-minute AI ethics lesson told as one continuous chalk drawing. The writing starts on a classroom board, floods the room, leaves through the window, runs down a street at dusk and crosses a river at night.
+A 60-minute AI ethics lesson built on true stories, two votes and a puzzle about fairness, told as one continuous chalk drawing. The writing starts on a classroom board, floods the room, leaves through the window, runs down a street at dusk and crosses a river at night.
 
 **Open it: https://saiharshilk.github.io/ai-ethics-course/**
 
@@ -27,6 +27,8 @@ Try it on the computer you'll present from first. If 3D graphics aren't availabl
 | `index.html` | The finished lesson, which GitHub Pages serves |
 | `blender/models/*.blend` | The 3D scenes, ready to open in Blender 5 |
 | `blender/*.py` | The scripts that model the scenes and save their lighting into textures |
+| `teaching-script.md` | The full script with timing, activities and sources |
+| `library-src/` | The source of the library website |
 | `src/slides.json` | The words and speaker notes |
 | `src/story.js` | Where each part is written, the drawings and the camera moves |
 | `src/main.js`, `glsl.js`, `chalk.js`, `shapes.js`, `audio.js` | The browser engine, shaders, chalk, dust shapes and sound |

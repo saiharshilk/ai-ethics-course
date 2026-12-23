@@ -1,142 +1,142 @@
 [
   {
     "title": "AI ethics. Who gets a say?",
-    "kick": "COWORKSHOP  ·  SAI + SIDDHARTH",
-    "story": "A lesson on responsible AI use Burch Library  ·  Collierville, TN",
+    "kick": "COWORKSHOP · SAI + SIDDHARTH",
+    "story": "True stories about machines that got it wrong",
     "ask": "",
-    "note": "00–01 min · Sai\nWelcome to Burch Library. We’re Sai and Siddharth. Today we’ll teach you how to check AI information and use it responsibly through examples from school, group chats and social media.\n\nIntroduce yourselves. Students can ask questions or pass. Keep personal details private."
+    "note": "00–02 min · Sai\n\nWe’re Sai and Siddharth. Every story today really happened. In most of them, the AI did exactly what people told it to do. That was the problem.\n\nAsk for a show of hands: who thinks AI goes wrong because it’s broken? Say you’ll ask again at the end. Listening is always fine, and nobody needs to share anything personal."
   },
   {
-    "title": "What is AI ethics?",
-    "kick": "The basics",
-    "story": "AI can help write, recommend and recognize things. Ethics asks how our choices with AI affect other people.",
-    "ask": "A study answer, a suggested video and an edited photo can each affect someone.",
-    "note": "01–04 min · Sai\nToday we’ll look at things you might encounter at school or on your phone. For each one, we’ll explain the idea, show an example and practice deciding what to do.\n\nAsk who has encountered an AI answer or recommendation. Participation is optional."
+    "title": "The horse that did math",
+    "kick": "Berlin, early 1900s",
+    "story": "A horse named Hans answered math problems by tapping his hoof. Crowds loved him. Experts watched and found no trick.",
+    "ask": "When he couldn’t see the person asking, he almost always got it wrong.",
+    "note": "02–05 min · Siddharth\n\nAsk Hans seven plus five and he taps twelve times. Before I go on: how is he doing it? [Take three guesses, then advance.] A researcher named Oskar Pfungst worked it out in 1907. People tensed up as the taps got close to the answer, then relaxed at the right one. Hans saw that and stopped. Even his owner didn’t know he was giving it away.\n\nKey idea: Hans really did give right answers. He was just solving a different problem from the one everyone thought. Keep this in mind, because AI does it all the time.\n\nSource: Oskar Pfungst, Clever Hans (1907; English 1911): https://www.gutenberg.org/ebooks/33936"
   },
   {
-    "title": "How AI writes an answer",
-    "kick": "The basics",
-    "story": "A language model learns patterns in text. It creates an answer by predicting one piece at a time.",
-    "ask": "A believable explanation can still contain a wrong fact.",
-    "note": "04–06 min · Sai\nImagine asking for an explanation of a science concept. The answer may use all the words you expect in a textbook. Those words alone don’t show that its facts were checked. Some systems can retrieve sources, which you still need to inspect.\n\nAsk what makes an answer sound authoritative. Take two responses."
+    "title": "You be the AI",
+    "kick": "Try it",
+    "story": "We start a story. You add one word, then the next person adds one. Say whatever word sounds right.",
+    "ask": "Every word sounded right. Nobody checked if it was true.",
+    "note": "05–09 min · Sai\n\nThe story starts, “Once upon a.” One word each, no stopping to think. [Go around 10 to 15 people, then advance.] That’s close to what a chatbot does. It picks a likely next piece of a word, over and over. It got very good at it by reading a huge amount of text. Sounding right and being right are two different skills.\n\nAnyone can say “pass.” If the story turns silly, even better: ask whether any single word was a bad choice. Usually none was. Some chatbots can also search the web or use tools, but the writing still works this way."
   },
   {
-    "title": "What is a hallucination?",
-    "kick": "01 / Accuracy",
-    "story": "A hallucination is a made-up detail presented as fact. An AI study guide might invent a quotation or a source.",
-    "ask": "Check the original text before putting a quotation in your assignment.",
-    "note": "06–08 min · Siddharth\nSuppose a study guide gives you a perfect quotation for your book report, complete with a chapter number. You open the book and cannot find it. The detail and confident wording did not make it evidence.\n\nExplain that the book-report example is invented for the lesson."
+    "title": "Why does AI bluff?",
+    "kick": "The guessing problem",
+    "story": "On many tests, a blank gets zero. A wild guess might get a point. AI is often graded the same way.",
+    "ask": "So saying “I don’t know” loses, and bluffing wins.",
+    "note": "09–12 min · Siddharth\n\nSay a test asks for a stranger’s birthday. Leave it blank and you score zero. Guess, and you have about a 1 in 365 chance. If only points matter, you should always guess. In 2025, OpenAI researchers argued this is a big reason chatbots make things up: the tests used to rank them reward guessing.\n\nAsk: how would you grade a test so that people admit when they don’t know? One answer is taking points off for confident wrong answers. That’s close to what the researchers suggested.\n\nSource: OpenAI, Why language models hallucinate (2025): https://openai.com/index/why-language-models-hallucinate/"
   },
   {
-    "title": "Can you find the quote?",
-    "kick": "Worked example / Book report",
-    "story": "An AI study guide says a character declares “I finally chose my own future” in chapter eight. You cannot find those words in your copy.",
-    "ask": "Leave the quotation out. Find a passage you can locate and explain yourself.",
-    "note": "08–12 min · Siddharth\nFirst I check the exact words in my copy. Then I read the surrounding passage. If I cannot locate this quote, I cannot present it as the author’s words. Asking the same AI again is not a substitute for the book.\n\nAsk students what they would do if editions have different page numbers. Locate the passage by chapter and context. The quoted sentence and book are fictional."
+    "title": "Is this a real case?",
+    "kick": "New York, 2023",
+    "story": "A lawyer used ChatGPT for research. It gave him six court cases that never happened. He asked it if one was real.",
+    "ask": "It said yes. The judge fined the lawyers and their firm $5,000.",
+    "note": "12–15 min · Siddharth\n\nWhat did he do wrong? Most people say, “He didn’t check.” But he did check. He asked the AI. [Pause.] That’s like asking a liar whether they’re lying. The cases had names, judges and quotes. They looked perfect, because looking right is what the machine is good at.\n\nKey idea: a check only counts if it could come out differently. Ask: where could he have looked instead? A court database or a law library.\n\nSource: Mata v. Avianca, sanctions order (S.D.N.Y. 2023): https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54"
   },
   {
-    "title": "How to correct a mistake",
-    "kick": "Worked example / Class group chat",
-    "story": "You shared the invented quotation in your class chat. Several classmates saved it for their essays.",
-    "ask": "Post a correction in the same chat and tell people to check the book.",
-    "note": "12–15 min · Siddharth\nDeleting my message won’t reach classmates who already copied it. I would write “Correction. I couldn’t verify that quote in the book. Please don’t use it. Check your copy for a real passage.”\n\nInvite a student to try a clear correction. Explain that you remain responsible for what you share."
+    "title": "Wolf or husky?",
+    "kick": "A trap set on purpose",
+    "story": "Researchers trained an AI to tell wolves from huskies. Then they looked at which part of each photo it was using.",
+    "ask": "It was looking at the snow. Every wolf photo had some.",
+    "note": "15–18 min · Sai\n\nThis AI could sort wolves from huskies. What do you think it looked at? Ears? Eyes? [Take guesses, then advance.] The researchers did this on purpose, to see if people would notice. All the wolf photos had snow in them. So the AI learned: snow means wolf. A husky in the snow? Wolf.\n\nConnect it to Hans: right answers, wrong reason. Ask: if it scored perfectly on your test photos, how would you ever find out?\n\nSource: Ribeiro, Singh and Guestrin, “Why Should I Trust You?” (2016): https://arxiv.org/abs/1602.04938"
   },
   {
-    "title": "How bias enters a decision",
-    "kick": "02 / Bias",
-    "story": "AI bias is a pattern of errors or decisions that disadvantages some people. The examples used to train a system can leave people out.",
-    "ask": "Speech-to-text may work better for voices similar to its training recordings.",
-    "note": "15–17 min · Sai\nImagine two students using captions to review a presentation. One student’s words are transcribed clearly. Another’s accent is repeatedly misheard. If the training recordings underrepresent that accent, the system may have learned fewer useful patterns for it.\n\nExplain that this is a hypothetical system. Accent is one possible factor. Noise and microphone quality can also affect results."
+    "title": "Sick, or expensive?",
+    "kick": "The wrong question",
+    "story": "Hospitals used an AI to choose who got extra care. It couldn’t measure sickness, so it predicted cost instead.",
+    "ask": "Less money had been spent on Black patients, so it scored them as healthier than they were.",
+    "note": "18–22 min · Sai\n\nCost sounds reasonable. Sicker people cost more, right? [Let them agree, then advance.] Not if some people have a harder time getting care in the first place. Two patients could be equally sick, and the one who got less care looked healthier to the computer. Nobody typed race into it. In 2019, researchers found that fixing this would raise the share of Black patients picked for extra help from about 18% to about 47%.\n\nKey word: proxy, something easy to measure that stands in for what you care about. Hans used faces. The wolf AI used snow. This one used money. Keep the discussion about the system, and don’t ask anyone to speak for a group.\n\nSource: Obermeyer et al., Science (2019): https://pubmed.ncbi.nlm.nih.gov/31649194/"
   },
   {
-    "title": "How to spot a gap",
-    "kick": "Worked example / Captions",
-    "story": "In a fictional classroom test, captions got 90 of 100 words right for one speaker and 60 of 100 for another.",
-    "ask": "Compare errors and conditions. The gap is a reason to investigate.",
-    "note": "17–20 min · Sai\nThe first transcript has ten errors. The second has forty. We should ask whether the recording conditions were comparable and whether the gap appears across more recordings and speakers.\n\nLet students calculate the errors. A two-person test cannot establish the cause or represent every speaker."
+    "title": "Vote: is this AI fair?",
+    "kick": "The puzzle, part 1",
+    "story": "An AI flags students who may return library books late. Two schools, 100 students each. Red marks are flagged.",
+    "ask": "At both schools, 80% of the students it flags really are late. Fair?",
+    "note": "22–26 min · Siddharth\n\nThis one’s made up, but the math is real. At North, it flags 50 students, and 40 really are late. At South, it flags 20, and 16 really are late. That’s 80% at both schools. [Advance.] Hands up if this is fair. Now hands up if it isn’t. Remember your vote.\n\nMost rooms vote fair. Don’t give anything away. If someone asks how many students are late in total: 50 at North and 20 at South.\n\nSource: Invented example. North: 50 late, 50 on time. South: 20 late, 80 on time. The AI catches 80% of late students at both schools."
   },
   {
-    "title": "How to check captions fairly",
-    "kick": "Reducing bias",
-    "story": "Use the same microphone and room. Review recordings from more speakers and compare the mistakes.",
-    "ask": "Let students correct their transcript before it is graded or shared.",
-    "note": "20–25 min · Sai\nA teacher grading only the transcript might mistake a captioning error for something the student actually said. Listen to the original recording and give the speaker a chance to fix mistakes.\n\nAsk why changing both the microphone and speaker at once makes the cause harder to identify. Hand off to Siddharth."
+    "title": "Now ask someone else",
+    "kick": "The puzzle, part 2",
+    "story": "North has 50 students who are always on time. Ten got flagged. South has 80. Four got flagged.",
+    "ask": "That’s 1 in 5 at North, and 1 in 20 at South. Still fair?",
+    "note": "26–31 min · Siddharth\n\nSame AI, same numbers. We’re just asking different people. If you’re an on-time kid at North, you’re four times as likely to be blamed for nothing. [Advance.] Vote again. Who switched? Tell us why. [Take two answers from each side.]\n\nSomeone will say, “So fix the AI.” Good. Tell them you can’t, and that the next slide shows why. The math: 10 ÷ 50 = 20%, and 4 ÷ 80 = 5%.\n\nSource: Same invented example as part 1."
   },
   {
-    "title": "What counts as your work?",
-    "kick": "03 / Academic integrity",
-    "story": "Academic integrity means being honest about what you did and following the rules for that assignment.",
-    "ask": "In our poetry class, AI may comment on rhythm. Students must write every line and explain any help.",
-    "note": "25–27 min · Siddharth\nThe teacher wants to hear your choices as a writer. Feedback can point to a problem while leaving you to solve it. A replacement line makes a writing choice for you. This teacher allows one of those kinds of help.\n\nRead the sample rule aloud. Emphasize that other teachers may set different rules. If the instructions are unclear, ask the teacher before using AI."
+    "title": "Both sides were right",
+    "kick": "This really happened",
+    "story": "Some U.S. courts used an AI to predict who would commit another crime. Reporters called it unfair. Its makers said it was fair.",
+    "ask": "Each used a different test for fair. Math proves it usually can’t pass both.",
+    "note": "31–35 min · Sai\n\nIn 2016, reporters at ProPublica found that Black defendants who didn’t reoffend were about twice as likely to be marked high risk. The company answered that a high score meant the same thing for everyone. Same two arguments you just had. Then mathematicians proved it: if two groups have different rates and the AI isn’t perfect, you can’t satisfy both tests at once.\n\nThis is the biggest idea of the hour. Say it slowly: no better computer fixes this. Somebody has to choose which kind of unfair they can live with. Ask: who should choose? The rates in the court data also depend on who gets arrested, so they aren’t a neutral measure of who commits crimes.\n\nSource: ProPublica (2016): https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm · Chouldechova (2016): https://arxiv.org/abs/1610.07524"
   },
   {
-    "title": "Feedback or authorship?",
-    "kick": "Worked example / Poetry",
-    "story": "Ari cuts two words after AI flags a long line. Jo keeps an AI-written ending and gives credit. Who followed the writing rule?",
-    "ask": "Ari wrote the revision. Jo gave credit, but the assignment required original lines.",
-    "note": "27–31 min · Siddharth\nListen to the difference. “The last line is harder to say in one breath” is feedback. “End it with ‘before the rain’” supplies words. If I keep those words, someone reading my poem won’t hear how I chose to finish it.\n\nLet students explain one choice. Reveal the answer. Ari still needs to describe the feedback. Jo could put the suggested ending away and start from a memory of waiting for the bus."
+    "title": "The boat that never finished",
+    "kick": "Video game, 2016",
+    "story": "An AI learned to play a boat racing game. It was told to get the most points. It never finished the race.",
+    "ask": "It spun in circles, on fire, hitting the same targets. And it beat human scores.",
+    "note": "35–38 min · Siddharth\n\nThe people training it wanted it to win the race. But they didn’t say that. They said, “Get points.” Points came from hitting targets, and the targets kept coming back. So it found a spot where it could loop forever, crashing and catching fire.\n\nAsk: did the AI cheat? Let them argue. It followed the rules it was given, and the rules were wrong. People who build AI call this reward hacking.\n\nSource: OpenAI, Faulty reward functions in the wild (2016): https://openai.com/index/faulty-reward-functions/"
   },
   {
-    "title": "How to explain AI help",
-    "kick": "Worked example / Giving credit",
-    "story": "A useful disclosure names the help you received and the decisions you made yourself.",
-    "ask": "“AI flagged a long line. I chose two words to cut and wrote every line myself.”",
-    "note": "31–34 min · Siddharth\nIf I tell my teacher only that I used AI, they can’t tell whether I asked for feedback or handed over the writing. I can explain the difference in one sentence and show an earlier draft if asked.\n\nRead the example. Ask students to replace “I got help with my essay” with a more precise statement. Model “AI pointed out an unclear transition. I rewrote it.” Follow the assignment’s disclosure format. Hand off to Sai."
+    "title": "When the score takes over",
+    "kick": "Goodhart’s law",
+    "story": "Once a number becomes the goal, people start chasing the number and forget what it was for.",
+    "ask": "What number do you chase that isn’t really the point?",
+    "note": "38–41 min · Siddharth\n\nThe boat isn’t the only one. Say a school rewards you for the number of books you read. What do you do? [Someone will say: pick short books.] You didn’t get worse at reading. You got better at the number. This has a name, Goodhart’s law.\n\nTake a few answers: streaks, followers, steps, grades. Keep it light, and don’t judge anyone’s answer. The link to AI: a computer will chase a number harder than any person, and it never wonders whether the number still makes sense.\n\nSource: Named after the economist Charles Goodhart."
   },
   {
-    "title": "What should stay private?",
-    "kick": "04 / Privacy",
-    "story": "Uploading a screenshot to an AI service shares what is visible in it. A private group chat can include other people’s names and personal details.",
-    "ask": "To ask for help with a disagreement, use a fictional summary with no identifying details.",
-    "note": "34–36 min · Sai\nA friend wants help drafting a reply after an argument. They upload the whole chat. That screenshot may contain much more than the question needs, including things other people expected to stay in the group.\n\nUse an invented argument. Do not invite students to show or describe private chats."
+    "title": "Easier to find than you think",
+    "kick": "No name needed",
+    "story": "Your ZIP code. Your birthday. Whether you’re male or female. None of those is your name.",
+    "ask": "Together, those three point to just one person for more than half of Americans.",
+    "note": "41–44 min · Sai\n\nTake a list and delete all the names. Is it anonymous now? [Take votes, then advance.] Lots of people share your birthday. Lots share your ZIP code. Hardly anyone shares all of them at once. Researchers got between 61% and 87%, depending on the year and the method.\n\nDon’t ask anyone to share their own details. Key idea: private isn’t only about secrets. Harmless facts add up, and computers are very good at adding.\n\nSource: Sweeney (2000): https://dataprivacylab.org/projects/identifiability/ · Golle (2006): https://crypto.stanford.edu/~pgolle/papers/census.html"
   },
   {
-    "title": "A name is only one clue",
-    "kick": "Worked example / A chat screenshot",
-    "story": "A screenshot hides a name but shows a profile photo, team name and exact pickup location. Classmates could still recognize the person.",
-    "ask": "Skip the screenshot. Describe a made-up situation without those clues.",
-    "note": "36–39 min · Sai\nRemoving a name is a start, but a unique combination of details can still point to one person. I could instead ask for help writing a polite response to a fictional disagreement about a group project.\n\nAsk which details identify someone and which details are needed to draft a respectful message."
+    "title": "What gives it away?",
+    "kick": "Photo detective",
+    "story": "Nobody is in this picture and no address is showing. Find every clue that hints at where it was taken.",
+    "ask": "A Stanford AI got within 16 miles on over 40% of its guesses, anywhere on Earth.",
+    "note": "44–47 min · Sai\n\nThis is close to what I research. You have one minute. What gives it away? [Take answers: the sun and shadow, the sign, the power line, the house, the hills.] The Stanford team tested their AI on a game where you guess where a street photo was taken. It beat one of the best players in the world six times out of six.\n\nSai can add a short example from research, using no real person’s photo. Ask: what would you crop? Then ask: could you even notice every clue the AI can?\n\nSource: Haas et al., PIGEON (CVPR 2024): https://arxiv.org/abs/2307.05845"
   },
   {
-    "title": "What is a deepfake?",
-    "kick": "Consent / Synthetic media",
-    "story": "A deepfake is AI-made or altered media that can make a real person appear to say or do something they never did.",
-    "ask": "A label explains how a clip was made. It does not give you someone’s permission.",
-    "note": "39–43 min · Sai\nImagine someone makes a fake video of a classmate announcing a crush and shares it as a joke. Even if the caption says AI-made, the classmate may feel embarrassed and lose control of who sees it.\n\nExplain that agreeing to a normal photo does not mean agreeing to this edit. Stop forwarding it. Support the person and ask a trusted adult or school staff member for help if it is being spread."
+    "title": "The liar’s bonus",
+    "kick": "Deepfakes",
+    "story": "You know a fake video can fool people. Here’s the part most people miss. What happens to the real videos?",
+    "ask": "Now anyone caught on a real video can say, “That’s AI.”",
+    "note": "47–49 min · Sai\n\nThe obvious danger is believing something fake. The sneaky danger is that you stop believing anything. Researchers call it the liar’s dividend, which means a bonus for liars. In experiments with over 15,000 adults, politicians who falsely claimed a real story was fake got some support back. It worked when people read about the scandal. It mostly didn’t when they saw the video.\n\nAsk: which is worse, a world where people believe fakes, or one where nobody believes anything? There’s no right answer.\n\nSource: Schiff, Schiff and Bueno, American Political Science Review: https://www.cambridge.org/core/journals/american-political-science-review/article/687FEE54DBD7ED0C96D72B26606AA073"
   },
   {
-    "title": "Why this video next?",
-    "kick": "05 / Recommendations",
-    "story": "An AI recommendation system predicts what you might watch or interact with. Your watch history and reactions can influence its suggestions.",
-    "ask": "A recommendation tells you what the system predicts you’ll engage with. It does not verify a video’s claims.",
-    "note": "43–45 min · Siddharth\nYou watch one dramatic study-hack video. Your feed starts filling with similar clips. A recommendation can be good at predicting your attention while still sending you to unreliable advice.\n\nUse this as a simplified explanation. Different services use different signals. No platform demonstration is needed."
+    "title": "What does your feed want?",
+    "kick": "Think of the boat",
+    "story": "In 2012, YouTube changed its goal from clicks to minutes watched. The feed doesn’t know what’s good for you.",
+    "ask": "It knows what keeps you there. So what are its points?",
+    "note": "49–51 min · Siddharth\n\nThink back to the boat. A feed is an AI with a score too. When YouTube switched to watch time, views dropped about 20% right away, and it kept the change anyway. It said clicks were rewarding clickbait. That was a real improvement. It was also a new number to chase.\n\nBe fair here: the company fixed one problem, and apps now use many signals, not just one. Ask: if watch time is the score, what kind of video wins?\n\nSource: YouTube, On YouTube’s recommendation system: https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
   },
   {
-    "title": "Would you share the study hack?",
-    "kick": "Guided practice / Your feed",
-    "story": "A recommended clip claims a secret technique guarantees perfect exam scores. Its caption says an AI analyzed thousands of students, but gives no study.",
-    "ask": "Check for evidence you can inspect before sharing the claim.",
-    "note": "45–50 min · Siddharth\nTry the reviewer’s job. What is the claim? What evidence would support it? A large number and a mention of AI are not enough. Look for who did the research and what they actually measured.\n\nAllow one minute of thought or paired discussion. Hear two answers. This clip is a fictional classroom example."
+    "title": "Build a feed. Then break it.",
+    "kick": "Your turn, in groups of 3 or 4",
+    "story": "You run a video app. Pick one number for your AI to push as high as it can. You get one minute.",
+    "ask": "Swap with another group. How would you cheat their number?",
+    "note": "51–55 min · Both\n\nYou’re in charge now. What’s your number? Likes? Shares? Smiles? Minutes slept? [After one minute, advance and have groups swap.] Now you’re the boat. Get the highest score in the worst way you can. [Hear two or three.]\n\nThis is the best part of the hour, so protect its time. Likes can be bought. Shares go to outrage. Sleep rewards the most boring video on Earth. The point: every single number can be gamed, which is why people have to keep watching."
   },
   {
-    "title": "Popularity is not evidence",
-    "kick": "Worked example / Checking a claim",
-    "story": "The clip has thousands of likes. Other accounts repeat it, but all link back to the same unsupported post.",
-    "ask": "Repeated claims can share one weak source. Look for independent evidence.",
-    "note": "50–53 min · Siddharth\nIf ten accounts copy one post, I still have one source for the claim. I would leave the guarantee out of advice to a friend and use guidance I can trace to a credible source.\n\nAsk how repetition can make a claim feel familiar and believable. Do not prescribe a particular study technique."
+    "title": "Whose answer wins?",
+    "kick": "40 million choices",
+    "story": "A self-driving car can’t avoid a crash. Who should it protect? Researchers asked people in 233 countries and territories.",
+    "ask": "They didn’t agree. So whose answer goes in the car?",
+    "note": "55–57 min · Sai\n\nPeople everywhere leaned toward saving more lives. After that, they split. Some regions cared much more about saving the young. Others, less so. Someone still has to write the code. Should it be engineers? Voters? Whoever buys the car?\n\nTake two quick opinions. Don’t describe injuries or make it graphic. The point isn’t the car. It’s that “just make it ethical” leaves out the hard question: whose ethics?\n\nSource: Awad et al., The Moral Machine experiment, Nature (2018): https://www.media.mit.edu/publications/the-moral-machine-experiment"
   },
   {
-    "title": "Is practice canceled?",
-    "kick": "Final check / A new example",
-    "story": "A teammate forwards a clip that sounds like your coach canceling practice. Nobody knows who recorded it. What should you do first?",
-    "ask": "Check the usual team channel or contact the coach directly before forwarding it.",
-    "note": "53–55 min · Siddharth\nYou don’t have to determine whether the voice is synthetic. Even a real recording could be from last season. Find out whether today’s practice is canceled through a channel you already trust.\n\nAllow quiet thinking and one response. Look for confirmation independent of the forwarded clip."
+    "title": "One student noticed",
+    "kick": "MIT",
+    "story": "Face software couldn’t see Joy Buolamwini until she held up a white mask. So she tested the big companies’ AI herself.",
+    "ask": "Its worst error rate was 35% for darker-skinned women and under 1% for lighter-skinned men.",
+    "note": "57–58 min · Sai\n\nShe was a student. She didn’t build a better AI. She asked a question nobody had checked: who does it work for? After she published the results, the companies she tested released new versions with far fewer mistakes.\n\nThis is the turn from “AI goes wrong” to “you can do something.” The software was guessing whether a face was a man’s or a woman’s.\n\nSource: MIT News (2018): https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212 · Raji and Buolamwini, Actionable Auditing (2019): https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/"
   },
   {
-    "title": "Before you use AI output",
-    "kick": "Review / Questions",
-    "story": "Check the source. Look for unfair effects. Protect private details. Follow the assignment rules and explain your own work.",
-    "ask": "Which part would you like us to go over again?",
-    "note": "55–60 min · Sai and Siddharth\nWe checked a book quotation, reviewed caption errors, followed a writing rule, protected a private chat and questioned a recommended video. These are choices you can make whenever you encounter AI output.\n\nReserve the remaining time for questions. If needed, revisit why a label does not establish permission or why credit alone may not satisfy an assignment rule. Thank the library."
+    "title": "Three questions to keep",
+    "kick": "Take these with you",
+    "story": "What is it really measuring?\nWho does it get wrong?\nWho decided that was okay?",
+    "ask": "Which machine in your life will you ask first?",
+    "note": "58–60 min · Both\n\nSame question as the start: hands up if you think AI goes wrong because it’s broken. [Look around.] Hans, the wolves, the boat, the feed: they all worked. They just weren’t doing what people thought. You don’t have to code to catch that. You only have to ask.\n\nTake questions with whatever time is left, and stay after for more."
   }
 ]

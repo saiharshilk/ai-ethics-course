@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import figure from '../assets/figure.webp?url';
+import { meta, hero, pillars, outcomes, nextSteps } from '../content/site';
+import { href, asset } from '../lib/url';
+---
+<Base path="/">
+  <div class="gallery">
+    <div class="stage" role="img" aria-label={hero.art}>
+      <div class="world" data-world data-bust={asset('3d/marble-bust.glb')}>
+        <picture>
+          <source media="(max-width: 900px)" srcset={asset('hero-still-mobile.webp')} />
+          <img class="still" src={asset('hero-still.webp')} alt="" fetchpriority="high" width="1440" height="900" />
+        </picture>
+      </div>
+      <div class="figure">
+        <img src={figure} alt="" width="900" height="940" />
+        <span class="eye left"></span><span class="eye right"></span>
+      </div>
+    </div>
+
+    <h1 class="headline">
+      {hero.lines.map((l, i) => (
+        <span class="row" style={`--i:${i}`}>
+          <span class="outline">{l} </span>
+          {i === hero.lines.length - 1 && <span class="fill" aria-hidden="true">{l}</span>}
+        </span>
+      ))}
+    </h1>
+
+    <div class="plaque">
+      <p class="quote">{hero.quote[0]} <em>{hero.quote[1]}</em> {hero.quote[2]}</p>
+      <p class="plain-line">{hero.sub} <span class="status">{meta.status}</span></p>
+    </div>
+    <ul class="quick">{hero.facts.map((f) => <li>{f}</li>)}</ul>
+
+    <a class="badge" href="#pillars" aria-label={hero.badgeLabel}>
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" /></defs>
+        <g class="spin"><text><textPath href="#ring" textLength="286">{hero.badge}</textPath></text></g>
+        <g class="globe"><circle cx="60" cy="60" r="21" /><ellipse cx="60" cy="60" rx="9" ry="21" /><path d="M39 60h42M43 48h34M43 72h34M60 39v42" /></g>
+      </svg>
+    </a>
+  </div>
+  <canvas class="intro-dots" aria-hidden="true"></canvas>
+
+  <section class="wrap pillars" id="pillars" aria-labelledby="pillars-title">
+    <h2 id="pillars-title" class="aside">{hero.between[0]} <em>{hero.between[1]}</em></h2>
+    <ol>
+      {pillars.map((p) => (
+        <li data-pillar={p.key}>
+          <a href={href(p.link.href)}>
+            <span class="word">{p.name}</span>
+            <span class="say">{p.line} <span class="go">{p.link.label}</span></span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap every" aria-labelledby="every-title">
+    <h2 id="every-title">{hero.every[0]} <em>{hero.every[1]}</em>{hero.every[2]}</h2>
+    <ol class="outcomes">{outcomes.map((o) => <li>{o}</li>)}</ol>
+    <nav class="doors-out" aria-label="Next steps">
+      {nextSteps.map((s) => <a href={href(s.href)}>{s.label}</a>)}
+    </nav>
+  </section>
+</Base>

@@ -1,0 +1,27 @@
+---
+import { lessons } from '../content/site';
+import { asset, href } from '../lib/url';
+interface Props { page: keyof typeof lessons }
+const { page } = Astro.props;
+const lesson = lessons[page];
+const materials = page === 'program' || page === 'library';
+---
+<header class:list={['wrap page-head', {tall: materials || page === 'about'}]}>
+  <h1>{lesson.title}</h1>
+  <p class="intro">{lesson.intro}</p>
+  {materials && <div class="actions no-print">
+    <a class="button" data-astro-reload href={asset('ai-ethics.html')}>Open AI ethics slides</a>
+    <a class="button" data-astro-reload href={asset('teaching-script.html')}>Teaching script</a>
+  </div>}
+</header>
+<section class="wrap block">
+  <h2>{lesson.heading}</h2>
+  <dl class="spec">
+    {lesson.rows.map(([title, text]) => <div><dt>{title}</dt><dd>{text}</dd></div>)}
+  </dl>
+  <div class="actions no-print">
+    {page !== 'program' && <a class="button" href={href('/program')}>Explore the lesson</a>}
+    {page !== 'safety' && <a class="button" href={href('/safety')}>Safety and ethics</a>}
+    {page === 'library' && <button class="button needs-js" type="button" data-print>Print details</button>}
+  </div>
+</section>

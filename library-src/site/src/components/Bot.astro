@@ -1,0 +1,20 @@
+---
+// NEXBOT, the machine. The original has plain LED eyes; the friendly copy adds an LED-dot smile.
+import figure from '../assets/figure.webp?url';
+const { smile = false } = Astro.props;
+// A smile drawn as a row of LED dots along a gentle curve (viewBox 60 x 24).
+// In SVG, y grows downward: the middle sits low (16) and the ends high (5), which reads as a smile.
+const dots = Array.from({ length: 13 }, (_, i) => {
+  const t = (i - 6) / 6;
+  return { x: 30 + t * 20, y: 16 - t * t * 11 };
+});
+---
+<div class:list={['bot', { smiling: smile }]}>
+  <img src={figure} alt="" width="900" height="940" loading="lazy" />
+  <span class="eye left"></span><span class="eye right"></span>
+  {smile && (
+    <svg class="smile" viewBox="0 0 60 24" aria-hidden="true">
+      {dots.map((d) => <circle cx={d.x} cy={d.y} r="1.35" />)}
+    </svg>
+  )}
+</div>

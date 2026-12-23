@@ -1,0 +1,16 @@
+---
+// A Spline scene in a clean frame. All words are HTML around the frame, never over the scene.
+import { asset } from '../lib/url';
+import { scenes } from '../content/site';
+const { scene, tone = 'plain' } = Astro.props as { scene: 'data-flow' | 'earth-globe' | 'earth-clouds'; tone?: 'plain' | 'wide' };
+const s = scenes[scene];
+---
+<figure class:list={['scene', `scene-${scene}`, { wide: tone === 'wide' }]} data-spline={scene}>
+  <div class="scene-stage" role="img" aria-label={s.alt}>
+    <img class="still" src={asset(`stills/${scene}.webp`)} alt="" width="1200" height="750" loading="lazy" decoding="async" />
+  </div>
+  <figcaption>
+    <p>{s.caption}</p>
+    {s.hint && <p class="hint">{s.hint}</p>}
+  </figcaption>
+</figure>

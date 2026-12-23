@@ -1,0 +1,28 @@
+---
+// One model per page. Each page asks for its own, so the cast is spread out instead of repeated.
+import Bot from './Bot.astro';
+import { asset } from '../lib/url';
+import { models, gmail } from '../content/site';
+const { kind } = Astro.props as { kind: 'bust' | 'nexbot' | 'cute' };
+const m = models[kind];
+---
+{kind === 'bust' && (
+  <div class="accent accent-bust" data-world data-variant="bust" data-bust={asset('3d/marble-bust.glb')} role="img" aria-label={m.alt}>
+    <img class="still" src={asset('accent-bust.webp')} alt="" width="640" height="640" />
+  </div>
+)}
+{kind === 'nexbot' && (
+  <div class="accent accent-bot" role="img" aria-label={m.alt}>
+    <Bot smile />
+    <p class="bubble">{models.nexbot.say}</p>
+  </div>
+)}
+{kind === 'cute' && (
+  <div class="accent accent-cute" data-spline="cute" data-track="window">
+    <div class="scene-stage" role="img" aria-label={m.alt}>
+      <img class="still" src={asset('stills/cute.webp')} alt="" width="900" height="900" />
+    </div>
+    <p class="bubble">{models.cute.say}</p>
+    <a class="touch" href={gmail} target="_blank" rel="noopener noreferrer">{models.cute.touch}</a>
+  </div>
+)}

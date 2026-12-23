@@ -1,0 +1,50 @@
+/* Styles for the Program, Families, Library and FAQ pages. */
+html:not(.js) .needs-js { display: none; }
+.stack > div { padding: 16px 0; border-top: 1px solid var(--line); }
+.stack dt { font: 400 1.35rem/1.25 var(--display); }
+.stack dd { margin: 6px 0 0; }
+.ethics-row dt a { color: var(--ethics); }
+.faq-page { max-width: 940px; padding-bottom: 56px; }
+.spec { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; margin: 0; }
+.spec > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.spec dt { color: var(--dim); }
+.spec dd { margin: 0; }
+.contact-title { margin-top: 36px; }
+@media (max-width: 900px) { .spec { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .spec > div { grid-template-columns: 1fr; gap: 2px; } }
+@media print {
+  .spec { column-gap: 24px; }
+  .spec > div { grid-template-columns: 7rem 1fr; padding: 5pt 0; break-inside: avoid; }
+  .columns { display: block; }
+}
+
+
+.columns { row-gap: 48px; }
+
+/* Cheaper first render: skip offscreen sections, and hide inactive tab panels before scripts run. */
+@media screen {
+  .promise, .foot { content-visibility: auto; contain-intrinsic-size: auto 340px; }
+  .block ~ .block, .split { content-visibility: auto; contain-intrinsic-size: auto 520px; }
+  html.js [data-tabs]:not([data-ready]) [data-panel] ~ [data-panel]:not(:target) { display: none; }
+  html.js [data-tabs]:not([data-ready]):has([data-panel]:target) [data-panel]:not(:target) { display: none; }
+}
+
+
+@media print {
+  .rows { margin: 8pt 0; }
+  .rows > div, .rows > li { padding: 4pt 0; }
+  .rows dt, .rows strong { font-size: 11.5pt; }
+  .plain li { padding-block: 2pt; }
+  .plain li::before { top: .85em; }
+  .lead { font-size: 11.5pt; }
+  .panel h3 { margin-top: 10pt; }
+  .ages tr { padding: 5pt 0; }
+  .ages tbody th { font-size: 12pt; }
+  .ages th, .ages td { padding: 1pt 0; }
+  .ages td::before { display: inline; margin-right: 4pt; }
+  .ages td::before { content: attr(data-label) ":"; }
+  .ages td a { display: inline; margin-right: 6pt; }
+  .checkpoints a { padding-block: 4pt; }
+  .foot { padding-block: 8pt; font-size: 8pt; }
+  .print-url a[href^="mailto:"]::after { content: none; }
+}
