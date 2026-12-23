@@ -1,0 +1,142 @@
+[
+  {
+    "title": "AI ethics. Who gets a say?",
+    "kick": "COWORKSHOP  ·  SAI + SIDDHARTH",
+    "story": "A lesson on responsible AI use Burch Library  ·  Collierville, TN",
+    "ask": "",
+    "note": "00–01 min · Sai\nWelcome to Burch Library. We’re Sai and Siddharth. Today we’ll teach you how to check AI information and use it responsibly through examples from school, group chats and social media.\n\nIntroduce yourselves. Students can ask questions or pass. Keep personal details private."
+  },
+  {
+    "title": "What is AI ethics?",
+    "kick": "The basics",
+    "story": "AI can help write, recommend and recognize things. Ethics asks how our choices with AI affect other people.",
+    "ask": "A study answer, a suggested video and an edited photo can each affect someone.",
+    "note": "01–04 min · Sai\nToday we’ll look at things you might encounter at school or on your phone. For each one, we’ll explain the idea, show an example and practice deciding what to do.\n\nAsk who has encountered an AI answer or recommendation. Participation is optional."
+  },
+  {
+    "title": "How AI writes an answer",
+    "kick": "The basics",
+    "story": "A language model learns patterns in text. It creates an answer by predicting one piece at a time.",
+    "ask": "A believable explanation can still contain a wrong fact.",
+    "note": "04–06 min · Sai\nImagine asking for an explanation of a science concept. The answer may use all the words you expect in a textbook. Those words alone don’t show that its facts were checked. Some systems can retrieve sources, which you still need to inspect.\n\nAsk what makes an answer sound authoritative. Take two responses."
+  },
+  {
+    "title": "What is a hallucination?",
+    "kick": "01 / Accuracy",
+    "story": "A hallucination is a made-up detail presented as fact. An AI study guide might invent a quotation or a source.",
+    "ask": "Check the original text before putting a quotation in your assignment.",
+    "note": "06–08 min · Siddharth\nSuppose a study guide gives you a perfect quotation for your book report, complete with a chapter number. You open the book and cannot find it. The detail and confident wording did not make it evidence.\n\nExplain that the book-report example is invented for the lesson."
+  },
+  {
+    "title": "Can you find the quote?",
+    "kick": "Worked example / Book report",
+    "story": "An AI study guide says a character declares “I finally chose my own future” in chapter eight. You cannot find those words in your copy.",
+    "ask": "Leave the quotation out. Find a passage you can locate and explain yourself.",
+    "note": "08–12 min · Siddharth\nFirst I check the exact words in my copy. Then I read the surrounding passage. If I cannot locate this quote, I cannot present it as the author’s words. Asking the same AI again is not a substitute for the book.\n\nAsk students what they would do if editions have different page numbers. Locate the passage by chapter and context. The quoted sentence and book are fictional."
+  },
+  {
+    "title": "How to correct a mistake",
+    "kick": "Worked example / Class group chat",
+    "story": "You shared the invented quotation in your class chat. Several classmates saved it for their essays.",
+    "ask": "Post a correction in the same chat and tell people to check the book.",
+    "note": "12–15 min · Siddharth\nDeleting my message won’t reach classmates who already copied it. I would write “Correction. I couldn’t verify that quote in the book. Please don’t use it. Check your copy for a real passage.”\n\nInvite a student to try a clear correction. Explain that you remain responsible for what you share."
+  },
+  {
+    "title": "How bias enters a decision",
+    "kick": "02 / Bias",
+    "story": "AI bias is a pattern of errors or decisions that disadvantages some people. The examples used to train a system can leave people out.",
+    "ask": "Speech-to-text may work better for voices similar to its training recordings.",
+    "note": "15–17 min · Sai\nImagine two students using captions to review a presentation. One student’s words are transcribed clearly. Another’s accent is repeatedly misheard. If the training recordings underrepresent that accent, the system may have learned fewer useful patterns for it.\n\nExplain that this is a hypothetical system. Accent is one possible factor. Noise and microphone quality can also affect results."
+  },
+  {
+    "title": "How to spot a gap",
+    "kick": "Worked example / Captions",
+    "story": "In a fictional classroom test, captions got 90 of 100 words right for one speaker and 60 of 100 for another.",
+    "ask": "Compare errors and conditions. The gap is a reason to investigate.",
+    "note": "17–20 min · Sai\nThe first transcript has ten errors. The second has forty. We should ask whether the recording conditions were comparable and whether the gap appears across more recordings and speakers.\n\nLet students calculate the errors. A two-person test cannot establish the cause or represent every speaker."
+  },
+  {
+    "title": "How to check captions fairly",
+    "kick": "Reducing bias",
+    "story": "Use the same microphone and room. Review recordings from more speakers and compare the mistakes.",
+    "ask": "Let students correct their transcript before it is graded or shared.",
+    "note": "20–25 min · Sai\nA teacher grading only the transcript might mistake a captioning error for something the student actually said. Listen to the original recording and give the speaker a chance to fix mistakes.\n\nAsk why changing both the microphone and speaker at once makes the cause harder to identify. Hand off to Siddharth."
+  },
+  {
+    "title": "What counts as your work?",
+    "kick": "03 / Academic integrity",
+    "story": "Academic integrity means being honest about what you did and following the rules for that assignment.",
+    "ask": "In our poetry class, AI may comment on rhythm. Students must write every line and explain any help.",
+    "note": "25–27 min · Siddharth\nThe teacher wants to hear your choices as a writer. Feedback can point to a problem while leaving you to solve it. A replacement line makes a writing choice for you. This teacher allows one of those kinds of help.\n\nRead the sample rule aloud. Emphasize that other teachers may set different rules. If the instructions are unclear, ask the teacher before using AI."
+  },
+  {
+    "title": "Feedback or authorship?",
+    "kick": "Worked example / Poetry",
+    "story": "Ari cuts two words after AI flags a long line. Jo keeps an AI-written ending and gives credit. Who followed the writing rule?",
+    "ask": "Ari wrote the revision. Jo gave credit, but the assignment required original lines.",
+    "note": "27–31 min · Siddharth\nListen to the difference. “The last line is harder to say in one breath” is feedback. “End it with ‘before the rain’” supplies words. If I keep those words, someone reading my poem won’t hear how I chose to finish it.\n\nLet students explain one choice. Reveal the answer. Ari still needs to describe the feedback. Jo could put the suggested ending away and start from a memory of waiting for the bus."
+  },
+  {
+    "title": "How to explain AI help",
+    "kick": "Worked example / Giving credit",
+    "story": "A useful disclosure names the help you received and the decisions you made yourself.",
+    "ask": "“AI flagged a long line. I chose two words to cut and wrote every line myself.”",
+    "note": "31–34 min · Siddharth\nIf I tell my teacher only that I used AI, they can’t tell whether I asked for feedback or handed over the writing. I can explain the difference in one sentence and show an earlier draft if asked.\n\nRead the example. Ask students to replace “I got help with my essay” with a more precise statement. Model “AI pointed out an unclear transition. I rewrote it.” Follow the assignment’s disclosure format. Hand off to Sai."
+  },
+  {
+    "title": "What should stay private?",
+    "kick": "04 / Privacy",
+    "story": "Uploading a screenshot to an AI service shares what is visible in it. A private group chat can include other people’s names and personal details.",
+    "ask": "To ask for help with a disagreement, use a fictional summary with no identifying details.",
+    "note": "34–36 min · Sai\nA friend wants help drafting a reply after an argument. They upload the whole chat. That screenshot may contain much more than the question needs, including things other people expected to stay in the group.\n\nUse an invented argument. Do not invite students to show or describe private chats."
+  },
+  {
+    "title": "A name is only one clue",
+    "kick": "Worked example / A chat screenshot",
+    "story": "A screenshot hides a name but shows a profile photo, team name and exact pickup location. Classmates could still recognize the person.",
+    "ask": "Skip the screenshot. Describe a made-up situation without those clues.",
+    "note": "36–39 min · Sai\nRemoving a name is a start, but a unique combination of details can still point to one person. I could instead ask for help writing a polite response to a fictional disagreement about a group project.\n\nAsk which details identify someone and which details are needed to draft a respectful message."
+  },
+  {
+    "title": "What is a deepfake?",
+    "kick": "Consent / Synthetic media",
+    "story": "A deepfake is AI-made or altered media that can make a real person appear to say or do something they never did.",
+    "ask": "A label explains how a clip was made. It does not give you someone’s permission.",
+    "note": "39–43 min · Sai\nImagine someone makes a fake video of a classmate announcing a crush and shares it as a joke. Even if the caption says AI-made, the classmate may feel embarrassed and lose control of who sees it.\n\nExplain that agreeing to a normal photo does not mean agreeing to this edit. Stop forwarding it. Support the person and ask a trusted adult or school staff member for help if it is being spread."
+  },
+  {
+    "title": "Why this video next?",
+    "kick": "05 / Recommendations",
+    "story": "An AI recommendation system predicts what you might watch or interact with. Your watch history and reactions can influence its suggestions.",
+    "ask": "A recommendation tells you what the system predicts you’ll engage with. It does not verify a video’s claims.",
+    "note": "43–45 min · Siddharth\nYou watch one dramatic study-hack video. Your feed starts filling with similar clips. A recommendation can be good at predicting your attention while still sending you to unreliable advice.\n\nUse this as a simplified explanation. Different services use different signals. No platform demonstration is needed."
+  },
+  {
+    "title": "Would you share the study hack?",
+    "kick": "Guided practice / Your feed",
+    "story": "A recommended clip claims a secret technique guarantees perfect exam scores. Its caption says an AI analyzed thousands of students, but gives no study.",
+    "ask": "Check for evidence you can inspect before sharing the claim.",
+    "note": "45–50 min · Siddharth\nTry the reviewer’s job. What is the claim? What evidence would support it? A large number and a mention of AI are not enough. Look for who did the research and what they actually measured.\n\nAllow one minute of thought or paired discussion. Hear two answers. This clip is a fictional classroom example."
+  },
+  {
+    "title": "Popularity is not evidence",
+    "kick": "Worked example / Checking a claim",
+    "story": "The clip has thousands of likes. Other accounts repeat it, but all link back to the same unsupported post.",
+    "ask": "Repeated claims can share one weak source. Look for independent evidence.",
+    "note": "50–53 min · Siddharth\nIf ten accounts copy one post, I still have one source for the claim. I would leave the guarantee out of advice to a friend and use guidance I can trace to a credible source.\n\nAsk how repetition can make a claim feel familiar and believable. Do not prescribe a particular study technique."
+  },
+  {
+    "title": "Is practice canceled?",
+    "kick": "Final check / A new example",
+    "story": "A teammate forwards a clip that sounds like your coach canceling practice. Nobody knows who recorded it. What should you do first?",
+    "ask": "Check the usual team channel or contact the coach directly before forwarding it.",
+    "note": "53–55 min · Siddharth\nYou don’t have to determine whether the voice is synthetic. Even a real recording could be from last season. Find out whether today’s practice is canceled through a channel you already trust.\n\nAllow quiet thinking and one response. Look for confirmation independent of the forwarded clip."
+  },
+  {
+    "title": "Before you use AI output",
+    "kick": "Review / Questions",
+    "story": "Check the source. Look for unfair effects. Protect private details. Follow the assignment rules and explain your own work.",
+    "ask": "Which part would you like us to go over again?",
+    "note": "55–60 min · Sai and Siddharth\nWe checked a book quotation, reviewed caption errors, followed a writing rule, protected a private chat and questioned a recommended video. These are choices you can make whenever you encounter AI output.\n\nReserve the remaining time for questions. If needed, revisit why a label does not establish permission or why credit alone may not satisfy an assignment rule. Thank the library."
+  }
+]

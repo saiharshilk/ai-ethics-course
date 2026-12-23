@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<!-- Chalk edition of the AI ethics lesson. 3D scenes modelled and lit in Blender. Source: src/ and blender/ in this repository.
+     Lettering strokes from EMS Delight (SIL Open Font License 1.1). Engine: three.js (MIT). -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI ethics. Who gets a say? · Chalk edition</title>
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#0b0d0b;overflow:hidden;color:#ece8dc;font:16px/1.45 ui-rounded,"Avenir Next","Segoe UI",system-ui,sans-serif}
+#stage{position:fixed;inset:0;background:#0b0d0b;cursor:none}#stage.awake,#stage.ov{cursor:default}#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}
+#load{position:absolute;inset:0;display:grid;place-content:center;gap:14px;background:#0b0d0b;color:#a9a797;font-size:15px;text-align:center;transition:opacity .8s;z-index:5}#load.gone{opacity:0;pointer-events:none}#load div{width:220px;height:2px;background:#2a2e29}#load i{display:block;height:100%;background:#d9d5c6;transform:scaleX(0);transform-origin:left;transition:transform .2s}
+#hint{position:absolute;right:3.2vw;bottom:8.5vh;font-size:clamp(13px,1.15vw,20px);color:#d8d3c2;opacity:0;transition:opacity 1.2s 1.2s;pointer-events:none}#hint.on{opacity:.75}
+#dock{position:absolute;left:50%;bottom:18px;translate:-50% 0;display:flex;align-items:center;gap:4px;padding:5px 8px;border-radius:12px;background:rgba(16,19,16,.72);backdrop-filter:blur(10px);opacity:0;transition:opacity .35s;z-index:4}.awake #dock,.nt #dock,.ov #dock,.plain #dock,#dock:focus-within{opacity:1}
+#dock button{width:40px;height:40px;border:0;border-radius:8px;background:none;color:#e4e0d2;display:grid;place-items:center;cursor:pointer}#dock button:hover{background:rgba(255,255,255,.09)}#dock button[aria-pressed=true]{color:#f0be50}button:focus-visible{outline:2px solid #f0be50;outline-offset:1px}#dock svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#n{font-variant-numeric:tabular-nums;font-size:14px;min-width:62px;text-align:center;color:#c9c5b6}
+#bar{position:absolute;left:0;right:0;bottom:0;height:2px;opacity:0;transition:opacity .35s;z-index:4}.awake #bar{opacity:.8}#bar i{display:block;height:100%;background:#d9d5c6;transform-origin:left;transition:transform .5s}
+#notes{position:absolute;left:50%;bottom:78px;translate:-50% 0;width:min(860px,92vw);max-height:38vh;overflow:auto;padding:18px 22px;border-radius:12px;background:rgba(14,17,14,.93);white-space:pre-line;font-size:17px;display:none;z-index:4}.nt #notes{display:block}
+#ov{position:absolute;inset:0;padding:5vh 5vw 100px;display:none;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;align-content:center;background:rgba(9,11,9,.88);z-index:3;overflow:auto}.ov #ov{display:grid}#ov button{display:flex;gap:12px;align-items:baseline;text-align:left;padding:16px;border:1px solid #34392f;border-radius:10px;background:#151a15;color:inherit;font:inherit;cursor:pointer}#ov button:hover{background:#1f261f}#ov .cur{border-color:#f0be50}#ov b{color:#f0be50;font-weight:600;font-size:13px}
+#plain{display:none;position:absolute;inset:0;padding:10vh 9vw;background:#18201a}.plain #plain{display:block}.plain #gl,.plain #hint{display:none}#plain h1{font-size:clamp(34px,6vw,92px);line-height:1.05;margin:.3em 0 .5em;max-width:16ch;text-wrap:balance}#plain p{font-size:clamp(20px,2.3vw,36px);max-width:40ch;margin-bottom:.8em}#plain .a{color:#f0be50}#plain small{font-size:18px;color:#9cc0d6}
+#live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+</head>
+<body>
+<main id="stage">
+<canvas id="gl"></canvas>
+<div id="plain"></div>
+<div id="hint">Press → to begin</div>
+<div id="load"><span>Setting up the classroom</span><div><i></i></div></div>
+<div id="notes" role="region" aria-label="Speaker notes"></div>
+<div id="ov" role="dialog" aria-label="Slide overview"></div>
+<div id="bar"><i></i></div>
+<nav id="dock" aria-label="Presenter controls">
+<button id="bp" type="button" aria-label="Back"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><span id="n"></span><button id="bx" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+<button id="bo" type="button" aria-label="Overview (O)" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button>
+<button id="bn" type="button" aria-label="Speaker notes (N)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+<button id="bm" type="button" aria-label="Mute sound (M)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 0 1 0 6"/></svg></button>
+<button id="bf" type="button" aria-label="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button>
+</nav>
+<div id="live" aria-live="polite"></div>
+</main>
+<!--DATA-->
+</body>
+</html>
