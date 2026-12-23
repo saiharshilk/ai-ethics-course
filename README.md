@@ -2,6 +2,8 @@
 
 A 60-minute AI ethics lesson told as one continuous chalk drawing. The writing starts on a classroom board, floods the room, leaves through the window, runs down a street at dusk and crosses a river at night.
 
+**Open it: https://saiharshilk.github.io/ai-ethics-course/**
+
 `index.html` is the whole lesson in one file. It works offline.
 
 ## Present it
