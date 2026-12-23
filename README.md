@@ -30,6 +30,7 @@ Try it on the computer you'll present from first. If 3D graphics aren't availabl
 | `src/slides.json` | The words and speaker notes |
 | `src/story.js` | Where each part is written, the drawings and the camera moves |
 | `src/main.js`, `glsl.js`, `chalk.js`, `shapes.js`, `audio.js` | The browser engine, shaders, chalk, dust shapes and sound |
+| `library/` | The built Coworkshop website for Burch Library, with the slides and teaching script |
 | `build.py` | Packs everything into `index.html` |
 
 ## Change the words, timing or drawings
