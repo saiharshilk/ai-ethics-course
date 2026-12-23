@@ -119,13 +119,15 @@ export function buildStory(S, tex, line) {
   const yd = { p: [-12.25, 2.3, 2.62], q: [-15.45, -.75, 2.62], f: 40 };
   b = B(10, 1, [K(1.0, { p: [-3.3, 1.62, 3.05], q: [-6.4, 1.2, 3.40], f: 40 }), K(1.9, { p: [-5.4, 1.45, 3.4], q: [-9, .6, 3.6], f: 46 }), K(3.4, { p: [-9.2, 1.7, 3.3], q: [-14.5, -.3, 3.0], f: 44 }), K(4.6, yd)], { exp: [2.5, .8, 2.6], tod: [.28, 1, 3], line: [line.at(-17), .4, 4.0], gold: 1 }, { fx: 'fly' }); b2 = B(10, 2, [K(2, { ...yd, p: [-12.35, 2.25, 2.58] })]);
   F.yard.r = V(0, 0, -1); F.yard.u = V(-1.32, 0, 0); block(b, b2, 'yard', 10, -4.92, 12.98, 2.95, 1.08, 4.0, { group: 'g11', tw: 1.05 }); b.wipes = [{ g: 'g10', at: 1.6, dur: .1 }];
-  { const g = { group: 'g11' }, X = -1.72, Y = 12.55, w = .014; put(b, 'yard', [D.rrect(X, Y - 1.42, 1.5, 1.36, .06, w), ...text('start', X + .10, Y - .32, .09, { w: .115 }), ...text('finish', X + .98, Y - 1.30, .09, { w: .115 }), D.poly([[X + .22, Y - .40], [X + .24, Y - 1.20], [X + .62, Y - 1.24], [X + .70, Y - .30], [X + 1.20, Y - .26], [X + 1.26, Y - 1.10]], w * .8), D.circle([X + .92, Y - .62], .035, w), D.circle([X + 1.08, Y - .72], .035, w), D.circle([X + .93, Y - .82], .035, w)], 6.6, 1.6, g); const loop = Array.from({ length: 90 }, (_, i) => { const a = i / 89 * Math.PI * 9; return [X + .98 + Math.cos(a) * (.15 + .012 * Math.sin(a * .7)), Y - .72 + Math.sin(a) * (.17 + .012 * Math.cos(a * .6))]; }); put(b2, 'yard', [{ pts: loop, w: w * .9 }], 1.6, 1.4, { ...g, col: RED }); }
+  { const g = { group: 'g11' }, X = -1.72, Y = 12.55, w = .014, A = [X + .75, Y - .46], B = [X + .30, Y - 1.02], C = [X + 1.20, Y - 1.02]; // three kinds of fair, and a side that always breaks
+    put(b, 'yard', [D.rrect(X, Y - 1.42, 1.5, 1.36, .06, w), D.line(A, B, w), D.line(A, C, w), D.line(B, C, w), D.circle(A, .045, w), D.circle(B, .045, w), D.circle(C, .045, w), ...text('right flags', X + .44, Y - .32, .088, { w: .12 }), ...text('false alarms', X + .06, Y - 1.24, .088, { w: .12 }), ...text('misses', X + 1.02, Y - 1.24, .088, { w: .12 })], 6.6, 1.8, g);
+    put(b2, 'yard', [D.line([B[0] - .13, B[1] - .13], [B[0] + .13, B[1] + .13], w * 1.8), D.line([B[0] - .13, B[1] + .13], [B[0] + .13, B[1] - .13], w * 1.8)], 1.8, .5, { ...g, col: RED }); }
 
   // ═════ 12 · down main street
   const wa = { p: [-57.55, 1.36, 3.35], q: [-57.55, 1.58, 9], f: 38 };
   b = B(11, 1, [K(1.2, { p: [-16, 1.5, 4.2], q: [-26, .3, 3.5], f: 48 }), K(2.3, { p: [-29, .75, 3.6], q: [-40, .5, 3.4], f: 54 }), K(3.4, { p: [-43, .6, 3.5], q: [-55, .6, 3.8], f: 54 }), K(4.3, { p: [-53.5, 1.0, 3.3], q: [-60, 1.2, 7.4], f: 46 }), K(5.4, wa)], { exp: [1.6, 1, 3], tod: [.92, .8, 3.4], gold: [0, .8, 3.0], line: [line.at(-66), .3, 4.0] }, { fx: 'fly' }); b2 = B(11, 2, [K(2, { ...wa, p: [-57.6, 1.34, 3.45] })]); block(b, b2, 'wallA', 11, 54.62, 3.04, 3.75, 1.42, 4.9, { group: 'g12' });
-  { const g = { group: 'g12' }, w = .02, c = [59.62, 1.98]; put(b, 'wallA', [D.circle(c, .56, w), D.circle(c, .34, w), D.circle(c, .12, w)], 7.6, 1.0, g); // the arrow misses, so the target gets redrawn around it
-    const h = [60.10, .86]; put(b2, 'wallA', [...D.arrow([58.72, 1.12], h, w, .12), D.line([58.72, 1.12], [58.62, 1.24], w), D.line([58.72, 1.12], [58.60, 1.03], w)], 1.7, .5, g); put(b2, 'wallA', [D.circle(h, .13, w), D.circle(h, .28, w), D.circle(h, .43, w)], 2.5, .9, { ...g, col: YEL }); }
+  { const g = { group: 'g12' }, w = .018, X = 58.62, Y = .56, at = (x, y) => [X + x * 1.9, Y + y * 1.75]; put(b, 'wallA', [D.rrect(X, Y, 1.9, 1.75, .12, w), ...text('start', ...at(.06, .84), .115, { w: .115 }), ...text('finish', ...at(.66, .06), .115, { w: .115 }), D.poly([at(.14, .78), at(.15, .22), at(.40, .19), at(.46, .84), at(.82, .86), at(.86, .20)], w * .8), D.circle(at(.62, .62), .045, w), D.circle(at(.73, .55), .045, w), D.circle(at(.62, .47), .045, w)], 7.4, 1.5, g); // the course, then the loop it found
+    const c = at(.656, .547), loop = Array.from({ length: 110 }, (_, i) => { const a = i / 109 * Math.PI * 11; return [c[0] + Math.cos(a) * (.19 + .014 * Math.sin(a * .7)), c[1] + Math.sin(a) * (.21 + .014 * Math.cos(a * .6))]; }); put(b2, 'wallA', [{ pts: loop, w: w * .9 }], 1.6, 1.5, { ...g, col: YEL }); }
 
   // ═════ 13 · a lit window: what stays private
   const wb = { p: [-92.55, 1.36, 3.5], q: [-92.55, 1.56, -2.2], f: 38 };
@@ -155,7 +157,7 @@ export function buildStory(S, tex, line) {
 
   // ═════ 18 · popularity: everything points back to one post
   const c18 = night(-178, 7.4, 2.4, [-218, 15.4, 3.8]); F.s18 = skyFrame(c18.p, c18.q, 40);
-  b = B(17, 1, [K(2.4, c18)], { solo: [0, 0, 1.0] }, { shape: { name: 'crowd', at: .1, dur: 2.6, f: 's18' } }); b2 = B(17, 2, [K(2.4, { ...c18, p: [-179, 7.5, 2.9] })], {}, { shape: { name: 'net', at: .1, dur: 2.6, f: 's18' } }); wipe(b, 'g17'); skyBlock(b, b2, 's18', 17, 1.2, { group: 'g18' });
+  b = B(17, 1, [K(2.4, c18)], { solo: [0, 0, 1.0] }, { shape: { name: 'crowd', at: .1, dur: 2.6, f: 's18' } }); b2 = B(17, 2, [K(2.4, { ...c18, p: [-179, 7.5, 2.9] })], {}, { shape: { name: 'net', at: .1, dur: 2.6, f: 's18' } }); wipe(b, 'g17'); skyBlock(b, b2, 's18', 17, 1.2, { group: 'g18', w: .92 });
 
   // ═════ 19 · is practice canceled: the coach's whistle
   const c19 = night(-184, 7.4, 4.0, [-224, 15.4, 3.4]); F.s19 = skyFrame(c19.p, c19.q, 40);

@@ -49,7 +49,7 @@ export const hero = {
 export const pillars = [
   {key:'ethics',name:'Fairness',line:'Two people can check the same AI, disagree about whether it’s fair, and both be right.',link:{label:'Explore the lesson',href:'/program'}},
   {key:'knowledge',name:'Bluffing',line:'Why would a chatbot make something up instead of saying “I don’t know”?',link:{label:'See the examples',href:'/program'}},
-  {key:'building',name:'Privacy',line:'Your ZIP code, birthday and sex are often enough to point to just you.',link:{label:'Read our approach',href:'/safety'}},
+  {key:'building',name:'Privacy',line:'Your ZIP code, full birth date and sex are often enough to point to just you.',link:{label:'Read our approach',href:'/safety'}},
 ];
 export const outcomes = ['What is it really measuring?', 'Who does it get wrong?', 'Who decided that was okay?'];
 export const promises = ['Prepared examples only','No live AI demonstrations','No accounts or coding','No personal information required','Participation is optional'].map(text=>({text,note:'',href:'/safety'}));
@@ -65,13 +65,13 @@ export const lessons = {
     title:'AI ethics', intro:'AI often goes wrong while doing exactly what it was told. In one hour, students work out why, using true stories about a counting horse, a boat that wouldn’t finish its race and an AI that was fair and unfair at the same time.',
     heading:'The hour at a glance',
     rows:[
-      ['0–9 min · Right for the wrong reason','A horse that did math, then a game where the whole room acts as the chatbot.'],
-      ['9–18 min · Why AI bluffs','Why guessing beats “I don’t know,” how lawyers ended up citing court cases that never happened, and what a wolf-spotting AI was really looking at.'],
-      ['18–35 min · The fairness puzzle','Students vote on whether an AI is fair, look at it from the other side, and vote again. Then they see the same argument play out in real courts.'],
-      ['35–41 min · Careful what you ask for','A game-playing AI finds a way to win without finishing. Where do people do the same thing?'],
-      ['41–49 min · Being found, being fooled','What a photo gives away, and why fake videos help people caught on real ones.'],
-      ['49–55 min · Build a feed, then break it','Groups design a video app’s goal, then swap and try to cheat it.'],
-      ['55–60 min · Who decides?','Whose answer goes in the car, what one student changed, and three questions to keep.'],
+      ['0–8 min · Right for the wrong reason','A horse that did math, then a game where the whole room acts as the chatbot.'],
+      ['8–18 min · Why AI goes wrong','Why bluffing beats “I don’t know,” how lawyers cited court cases that never happened, and what a wolf-spotting AI was really looking at.'],
+      ['18–32 min · The fairness puzzle','Students vote on whether an AI is fair, look at it from the other side, and vote again. Then they see the same argument in real courts, and the math that says nobody can have it all.'],
+      ['32–35 min · Careful what you ask for','A game-playing AI beats human scores without ever finishing the race.'],
+      ['35–42 min · Being found, being fooled','Why deleting your name isn’t enough, what a photo gives away, and how fake videos help people caught on real ones.'],
+      ['42–52 min · Build a feed, then break it','Groups design a video app’s goal, then swap and try to cheat it.'],
+      ['52–60 min · You and AI','What happened when students practiced math with a chatbot, how one student got companies to fix their software, and three questions to keep.'],
     ],
   },
   safety: {
@@ -79,6 +79,7 @@ export const lessons = {
     heading:'During the lesson',
     rows:[
       ['Privacy','Students can answer, listen or pass. We ask everyone to leave real names, messages and photos out of the discussion.'],
+      ['Schoolwork','We look at research on students who used AI to practice math, and ask everyone to follow their own teacher’s rules and say how AI helped them.'],
       ['Consent','We talk about how deepfakes affect trust without showing any. No real person’s photo or video is used.'],
       ['Hard topics','Some stories involve race, health care and the courts. We stick to what the research found and never ask anyone to speak for a group. Nothing graphic is shown.'],
       ['Honest about limits','Every real story lists its source in our teaching script. When experts disagree, we say so.'],
@@ -99,7 +100,7 @@ export const lessons = {
     heading:'Program details',
     rows:[
       ['Format','One free session with prepared slides, two room votes, short group activities and questions. Sai Konchada and Siddharth Sivaraman lead the lesson.'],
-      ['Learning goals','Students learn why chatbots make things up, how an AI can be biased without being told anyone’s race, why two fair tests can disagree, and what to ask about any system that makes decisions about them.'],
+      ['Learning goals','Students learn why chatbots make things up, how an AI can be biased without being told anyone’s race, why no AI can pass every test of fairness, when AI help gets in the way of learning, and what to ask about any system that makes decisions about them.'],
       ['Technology','The offline presentation runs on a presenter laptop connected to a screen. No AI platforms, live tool demonstrations, programming or student devices are involved.'],
       ['Room setup','Seating facing a projector or display. No student workstations or internet connection are needed for the lesson.'],
       ['Status','Awaiting library review and scheduling.'],

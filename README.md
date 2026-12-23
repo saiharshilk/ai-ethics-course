@@ -1,6 +1,6 @@
 # AI ethics. Who gets a say?
 
-A 60-minute AI ethics lesson built on true stories, two votes and a puzzle about fairness, told as one continuous chalk drawing. The writing starts on a classroom board, floods the room, leaves through the window, runs down a street at dusk and crosses a river at night.
+A 60-minute AI ethics lesson built on true stories, room votes and a puzzle about fairness, told as one continuous chalk drawing. The writing starts on a classroom board, floods the room, leaves through the window, runs down a street at dusk and crosses a river at night.
 
 **Open it: https://saiharshilk.github.io/ai-ethics-course/**
 
