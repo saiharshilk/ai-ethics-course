@@ -88,11 +88,11 @@ Source: Invented example. North: 50 late, 50 on time. South: 20 late, 80 on time
 
 Same AI, same numbers. We’re just asking different people. Let’s see it. [Ask 10 volunteers to stand. They’re on-time students at North. Two sit down: they got blamed for nothing. Then say, “At South, I’d need 20 of you standing before even one sits.”] An on-time kid at North is four times as likely to be blamed for nothing. [Advance.] Vote again. Who switched? Tell us why.
 
-*Someone will say, “So fix the AI.” Say: “You can make the false alarms match. But then it has to miss more late students at one school, or its flags mean different things at each school. The unfairness moves.” The math: 10 ÷ 50 = 20%, and 4 ÷ 80 = 5%. If nobody wants to stand, use hands.*
+*Someone will say, “So fix the AI.” Say: “You can make the false alarms match. But unless they drop to zero, it has to miss more late students at one school, or its flags mean different things at each school. The unfairness moves.” The math: 10 ÷ 50 = 20%, and 4 ÷ 80 = 5%. If nobody wants to stand, use hands.*
 
 Source: Same invented example as part 1.
 
-## 10. Both sides were right
+## 10. Both sides had a point
 
 **25–29 min · Sai**
 
@@ -102,19 +102,19 @@ This is about how a tool treated people, not about what any group is like. In 20
 
 Source: ProPublica (2016): https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm
 
-## 11. The rule nobody can beat
+## 11. The rule no AI can beat
 
-**29–32 min · Sai**
+**29–33 min · Sai**
 
-Can’t a smarter computer fix this? No. This isn’t a bug. It’s a math proof. [Point to the triangle.] Our library AI matched two of these. Its flags were right 80% of the time at both schools, and it missed 20% of late students at both. So false alarms had to come out different. Fix those, and one of the others breaks. [Advance.] Somebody has to choose which kind of unfair they can live with. That choice isn’t math. It’s ethics.
+Can’t a smarter computer fix this? Only if it never blames anyone by mistake. Real predictions about people almost never manage that. This isn’t a bug. It’s a math proof. [Point to the triangle.] Our library AI matched two of these. Its flags were right 80% of the time at both schools. It missed 10 of the 50 late students at North and 4 of the 20 at South, and both of those are 20%. So false alarms had to come out different. Make those match, while there are still false alarms, and one of the others stops matching. [Advance.] Somebody has to choose which kind of unfair they can live with. That choice isn’t math. It’s ethics.
 
-*This is the biggest idea of the hour, so say it slowly. In pairs: who should get to choose? The company? A judge? The people being scored? The two exceptions are an AI that never makes a mistake and two groups with the same rate. The misses: 10 of 50 late students at North and 4 of 20 at South, both 20%.*
+*This is the biggest idea of the hour, so say it slowly. In pairs: who should get to choose? The company? A judge? The people being scored? The exceptions: both groups have the same rate, or the AI never raises a false alarm. (An AI that catches nobody is a useless third case.)*
 
 Source: Chouldechova, Fair prediction with disparate impact (2016): https://arxiv.org/abs/1610.07524
 
 ## 12. The boat that never finished
 
-**32–35 min · Siddharth**
+**33–36 min · Siddharth**
 
 The people training it wanted it to win the race. But they didn’t say that. They said, “Get points.” Points came from hitting targets, and the targets kept coming back. So it found a spot where it could loop forever, crashing and catching fire. On average it scored about 20% higher than human players. Quick vote: did it cheat?
 
@@ -124,7 +124,7 @@ Source: OpenAI, Faulty reward functions in the wild (2016): https://openai.com/i
 
 ## 13. Easier to find than you think
 
-**35–37 min · Sai**
+**36–38 min · Sai**
 
 Take a list and delete all the names. Is it anonymous now? [Take votes, then advance.] Lots of people share your birth date. Lots share your ZIP code. Hardly anyone shares all of them at once. Researchers got between 61% and 87%, depending on the year and the method.
 
@@ -134,11 +134,11 @@ Source: Sweeney (2000): https://dataprivacylab.org/projects/identifiability/ · 
 
 ## 14. What gives it away?
 
-**37–40 min · Sai**
+**38–40 min · Sai**
 
-This is close to what I research. You have one minute. Pick a clue and say what it could tell you. [Take answers, then advance to circle them.] The shadow hints at the time of day and how far you are from the equator. A sign gives you a language. Power poles, plants and houses look different from place to place. One clue is weak. Five together are strong. The Stanford AI also beat one of the best players in the world, six games out of six.
+This is close to what I research. Pick a clue and say what it could tell you. [Take answers, then advance to circle them.] The shadow hints at the time of day and how far you are from the equator. A sign gives you a language. Power poles, plants and houses look different from place to place. One clue is weak. Five together are strong. The Stanford AI also beat one of the best players in the world, six games out of six.
 
-*This is the same idea as the last slide: small facts add up. Ask: what would you crop? Then: could you even notice every clue the AI can? If you’re running late, skip this slide.*
+*This is the same idea as the last slide: small facts add up. Ask: what would you crop? Then: could you even notice every clue the AI can? This slide is your cushion. If you’re even a minute behind, skip it.*
 
 Source: Haas et al., PIGEON (CVPR 2024): https://arxiv.org/abs/2307.05845
 
@@ -170,11 +170,11 @@ You’re in charge now. What’s your number? Likes? Shares? Smiles? Minutes sle
 
 *This is the best part of the hour, so protect its time. Likes can be bought. Shares go to outrage. Sleep rewards the most boring video on Earth. The point: every single number can be gamed, which is why people have to keep watching.*
 
-## 18. What is homework measuring?
+## 18. What is practice for?
 
 **52–55 min · Siddharth**
 
-Before I show you what happened: who did better on the test? [Vote, then advance.] The finished homework was the score. Learning math was the point. The chatbot helped them get the score and skip the point. That’s the boat. But here’s the twist. Another group used a version that gave hints instead of answers, and most of the harm went away. So the question isn’t “AI, yes or no?” It’s “What is it doing for me, and what is it doing instead of me?”
+Before I show you what happened: who did better on the test? [Vote, then advance.] Right answers in practice were the score. Learning math was the point. The chatbot helped with the score and let them skip the point. That’s the boat. But here’s the twist. Another group used a version that gave hints instead of answers. They did about as well on the test as students with no AI. Not worse, but not better. So the question isn’t “AI, yes or no?” It’s “What is it doing for me, and what is it doing instead of me?”
 
 *Don’t ask who uses AI for homework. Ask: how could you set up a chatbot so that it teaches you and doesn’t just finish the work? Two more things worth saying: follow your teacher’s rules and say how AI helped, and don’t type private details about yourself or your friends into a chatbot.*
 
@@ -194,6 +194,6 @@ Source: MIT News (2018): https://news.mit.edu/2018/study-finds-gender-skin-type-
 
 **57–60 min · Both**
 
-Same question as the start: hands up if you think AI goes wrong because it’s broken. [Look around.] Hans, the wolves, the boat, the feed: they all did what they were set up to do. It just wasn’t what people thought. You don’t have to code to catch that. You only have to ask. So here’s one to start with. When you use AI for school, what is it really measuring: your learning, or your finished page?
+Same question as the start: hands up if you think AI goes wrong because it’s broken. [Look around.] The wolf spotter, the boat, the feed: they all did what they were set up to do. It just wasn’t what people thought. You don’t have to code to catch that. You only have to ask. So here’s one to start with. When you use AI for school, what is it really measuring: your learning, or your finished page?
 
 *Take questions with whatever time is left, and stay after for more.*

@@ -67,9 +67,9 @@ export const lessons = {
     rows:[
       ['0–8 min · Right for the wrong reason','A horse that did math, then a game where the whole room acts as the chatbot.'],
       ['8–18 min · Why AI goes wrong','Why bluffing beats “I don’t know,” how lawyers cited court cases that never happened, and what a wolf-spotting AI was really looking at.'],
-      ['18–32 min · The fairness puzzle','Students vote on whether an AI is fair, look at it from the other side, and vote again. Then they see the same argument in real courts, and the math that says nobody can have it all.'],
-      ['32–35 min · Careful what you ask for','A game-playing AI beats human scores without ever finishing the race.'],
-      ['35–42 min · Being found, being fooled','Why deleting your name isn’t enough, what a photo gives away, and how fake videos help people caught on real ones.'],
+      ['18–33 min · The fairness puzzle','Students vote on whether an AI is fair, look at it from the other side, and vote again. Then they see the same argument in real courts, and the math that says nobody can have it all.'],
+      ['33–36 min · Careful what you ask for','A game-playing AI beats human scores without ever finishing the race.'],
+      ['36–42 min · Being found, being fooled','Why deleting your name isn’t enough, what a photo gives away, and how fake videos help people caught on real ones.'],
       ['42–52 min · Build a feed, then break it','Groups design a video app’s goal, then swap and try to cheat it.'],
       ['52–60 min · You and AI','What happened when students practiced math with a chatbot, how one student got companies to fix their software, and three questions to keep.'],
     ],
@@ -100,7 +100,7 @@ export const lessons = {
     heading:'Program details',
     rows:[
       ['Format','One free session with prepared slides, two room votes, short group activities and questions. Sai Konchada and Siddharth Sivaraman lead the lesson.'],
-      ['Learning goals','Students learn why chatbots make things up, how an AI can be biased without being told anyone’s race, why no AI can pass every test of fairness, when AI help gets in the way of learning, and what to ask about any system that makes decisions about them.'],
+      ['Learning goals','Students learn why chatbots make things up, how an AI can be biased without being told anyone’s race, why an AI usually can’t pass every test of fairness, when AI help gets in the way of learning, and what to ask about any system that makes decisions about them.'],
       ['Technology','The offline presentation runs on a presenter laptop connected to a screen. No AI platforms, live tool demonstrations, programming or student devices are involved.'],
       ['Room setup','Seating facing a projector or display. No student workstations or internet connection are needed for the lesson.'],
       ['Status','Awaiting library review and scheduling.'],
