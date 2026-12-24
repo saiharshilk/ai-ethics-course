@@ -173,6 +173,13 @@ We hold that it stopped while the airline was in bankruptcy, and began again on 
     R="""The airline points to several earlier decisions. We have read each of them with care, and each one says what the airline needs it to say.
 
 None of them can be found in any library. No judge recalls writing them. The names, the dates and the page numbers are exactly the kind that real cases have, and that is all they have in common with real cases."""
+    if os.environ.get('BOOK')=='story': # lesson 2 opens a novel instead of the court reports
+        L="""Mara left the bakery before the lamps were lit. The road to the river was empty, and the wind carried the smell of rain. She had folded the letter twice and put it in the pocket of her coat, where she could feel its corner each time she took a step.
+
+Her brother had told her to wait until morning. He was usually right about such things. She walked on anyway, counting the fence posts."""
+        R="""At the landing the ferryman was coiling a rope. He looked at her shoes, then at the sky. "Last crossing," he said. "You will have to stand." She nodded and stepped down beside the crates.
+
+Nobody spoke on the water. The far bank came closer by inches, one window lit, then two."""
     ink=(52,42,34)
     def para(x,y,w,t,f):
         for p in t.split('\n\n'):
@@ -181,7 +188,7 @@ None of them can be found in any library. No judge recalls writing them. The nam
                 if d.textlength(line+wd,font=f)>w: d.text((x,y),line,font=f,fill=ink); y+=46; line=''
                 line+=wd+' '
             d.text((x,y),line,font=f,fill=ink); y+=46
-    d.text((360,150),'COURT REPORTS',font=F(46),fill=ink); d.line((440,225,600,225),fill=ink,width=2); para(130,300,780,L,F(33)); para(1150,150,780,R,F(33))
+    d.text((360,150),'CHAPTER EIGHT' if os.environ.get('BOOK')=='story' else 'COURT REPORTS',font=F(46),fill=ink); d.line((440,225,600,225),fill=ink,width=2); para(130,300,780,L,F(33)); para(1150,150,780,R,F(33))
     d.text((500,1340),'112',font=F(28),fill=ink); d.text((1520,1340),'113',font=F(28),fill=ink)
     im.save(OUT+'/_page.png'); return bpy.data.images.load(OUT+'/_page.png')
 def book():

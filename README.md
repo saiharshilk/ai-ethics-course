@@ -6,6 +6,15 @@ A 60-minute AI ethics lesson built on true stories, room votes and a puzzle abou
 
 `index.html` is the whole lesson in one file. It works offline.
 
+## Lessons
+
+| Lesson | Slides | Plan | Printables |
+|---|---|---|---|
+| 1. Who gets a say? | [Open](https://saiharshilk.github.io/ai-ethics-course/) | [Script](https://saiharshilk.github.io/ai-ethics-course/library/teaching-script.html) | [Cards and signs](https://saiharshilk.github.io/ai-ethics-course/library/cards.html) |
+| 2. Who pays the price? | [Open](https://saiharshilk.github.io/ai-ethics-course/lesson-2/) | [Lesson plan](https://saiharshilk.github.io/ai-ethics-course/lesson-2/lesson-plan.html) | [Role cards](https://saiharshilk.github.io/ai-ethics-course/lesson-2/cards.html) |
+
+Both lessons use the same 3D world and engine. Lesson 2's own words, drawings and settings are in `lesson-2/src/`. The words appear in both `lesson-2/src/slides.json` and `lesson-2/lesson-plan.md`, so change both.
+
 ## Present it
 
 Open the page and press **F** for fullscreen, then **→** to begin.
@@ -44,6 +53,12 @@ python3 build.py index.html /path/to/that/folder index.html
 ```
 
 This reuses the 3D scenes already inside `index.html`. The title slide's words are in `src/story.js`.
+
+For lesson 2, edit `lesson-2/src/` and run:
+
+```bash
+LESSON=lesson-2 python3 build.py lesson-2/index.html /path/to/that/folder lesson-2/index.html
+```
 
 ## Change the 3D scenes
 
